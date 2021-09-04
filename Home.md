@@ -1,1 +1,1 @@
-Welcome to the influencer-hugo wiki!
+[Popular sites powered by Influencer Hugo](https://github.com/themefisher/influencer-hugo/wiki/Popular-sites-powered-by-Influencer-Hugo)
